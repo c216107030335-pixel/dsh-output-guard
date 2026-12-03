@@ -1,0 +1,5 @@
+# dsh-output-guard bundle patch
+- insert:
+    - id: output-guard
+      name: dsh-output-guard
+      inject: []
