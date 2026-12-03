@@ -1,0 +1,14 @@
+{
+  "name": "dsh-output-guard",
+  "version": "2.2.0",
+  "description": "Strip leaked tool-call markers from model output and retry once when a reply is marker-only.",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "guard", "sanitize"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
